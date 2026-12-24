@@ -3,7 +3,7 @@
 {
     'name': 'Slim4 Connector',
     'summary': 'Connect Odoo to Slimstock Slim4 for demand forecasting and inventory optimisation',
-    'version': '19.0.1.0.0',
+    'version': '20.0.1.0.0',
     'category': 'Inventory/Inventory',
     'author': 'Slimstock',
     'website': 'https://www.slimstock.com',
